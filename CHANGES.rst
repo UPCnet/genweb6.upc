@@ -2,11 +2,10 @@ Changelog
 =========
 
 
-1.41 (unreleased)
+1.41 (2026-11-16)
 -----------------
 
-- Nothing changed yet.
-
+* [ADD] Google Maps API Key in contact settings to use Maps Embed API [Clàudia Andreu]
 
 1.40 (2026-11-02)
 -----------------
