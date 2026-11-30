@@ -200,7 +200,9 @@ class UPCSettingsForm(controlpanel.RegistryEditForm):
         contact_emails_table = data.get('contact_emails_table', [])
         if contact_emails_table:
             for contact in contact_emails_table:
-                contact['language'] = contact['language'][0]
+                # Según la versión del widget, la Choice llega como lista o como valor
+                if isinstance(contact.get('language'), (list, tuple)):
+                    contact['language'] = contact['language'][0] if contact['language'] else None
                 replace_contact_emails_table.append(contact)
 
         data['contact_emails_table'] = replace_contact_emails_table
