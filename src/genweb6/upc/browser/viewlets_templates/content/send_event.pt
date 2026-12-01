@@ -6,7 +6,7 @@
          role="alert">
         <strong i18n:translate="">ATENCIÓ:</strong>
         <span i18n:translate="">Aquesta activitat ja s'ha enviat a l'Agenda de la UPC.</span>
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close" i18n:attributes="aria-label label_close"></button>
     </div>
 
     <div class="alert alert-info alert-dismissible fade show"
@@ -19,7 +19,7 @@
            i18n:translate="">
             Send to the general UPC calendar
         </a>
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close" i18n:attributes="aria-label label_close"></button>
     </div>
 
 </div>

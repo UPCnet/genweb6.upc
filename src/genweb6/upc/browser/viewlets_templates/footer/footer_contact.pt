@@ -6,7 +6,7 @@
            tal:condition="python:upc_config.contacte_al_peu or upc_config.contacte_BBDD_or_page or has_custom_map"
            i18n:domain="genweb6.upc">
 
-  <div id="footer-contact" role="contentinfo"
+  <div id="footer-contact"
        tal:define="custom_info view/getContactPersonalized">
 
     <div class="row">
