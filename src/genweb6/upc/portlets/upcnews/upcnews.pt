@@ -14,6 +14,7 @@
 
                 <div class="d-flex flex-row">
 
+                    <!--! Icona decorativa: l'enllaç és el del títol -->
                     <span class="external-url-icon text-decoration-none pe-4"
                           aria-hidden="true"></span>
 
@@ -25,6 +26,8 @@
                                            title entry/summary | nothing">
 
                             <span tal:replace="entry/title | nothing">Title</span>
+
+                            <span class="visually-hidden"> (<tal:nw i18n:domain="genweb" i18n:translate="obrir_link_finestra_nova">Obrir link a una finestra nova</tal:nw>)</span>
 
                         </a>
 
@@ -47,8 +50,7 @@
 
         <a class="portlet-show-more small text-decoration-none" target="_blank"
            tal:attributes="href view/getURLPremsa">
-            <span i18n:domain="genweb" i18n:translate="more_url">More</span>
-        </a>
+            <span i18n:domain="genweb" i18n:translate="more_url">More</span><span class="visually-hidden"> (<tal:nw i18n:domain="genweb" i18n:translate="obrir_link_finestra_nova">Obrir link a una finestra nova</tal:nw>)</span></a>
 
     </div>
 

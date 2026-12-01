@@ -77,8 +77,10 @@
                 <div class="modal-body">
                   <dl>
                     <tal:fields repeat="field python:packet[1].fields">
-                        <dt tal:content="field">Label name</dt>
-                        <dd><input type="text" tal:attributes="name python:field.lower()" /></dd>
+                        <tal:f tal:define="field_id python:'%s-%s' % (packet[0], field.lower())">
+                        <dt><label tal:attributes="for field_id" tal:content="field">Label name</label></dt>
+                        <dd><input type="text" tal:attributes="name python:field.lower(); id field_id" /></dd>
+                        </tal:f>
                     </tal:fields>
                   </dl>
                   <dl tal:condition="view/isAlreadyConfigured">

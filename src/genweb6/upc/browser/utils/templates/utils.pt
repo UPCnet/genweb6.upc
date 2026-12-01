@@ -47,8 +47,8 @@
                   <h5 class="card-title" i18n:translate="">User information alta TFE</h5>
                   <form tal:attributes="action string:${portal_url}/bs_user_info_alta_tfe" method="get">
                     <div class="mb-3">
-                      <label for="user" class="form-label">Username</label>
-                      <input type="text" class="form-control" id="user" name="user">
+                      <label for="user-alta-tfe" class="form-label">Username</label>
+                      <input type="text" class="form-control" id="user-alta-tfe" name="user">
                     </div>
                     <button type="submit" class="btn btn-primary" formtarget="_blank">Submit</button>
                   </form>

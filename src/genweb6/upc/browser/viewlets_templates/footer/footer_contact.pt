@@ -59,8 +59,8 @@
               </a>
             </p>
             <p tal:condition="dades_unitat/codi_upc | nothing">
-              <a tal:attributes="href string:https://directori.upc.edu/directori/dadesUE.jsp?id=${dades_unitat/codi_upc}" target="_blank"
-                i18n:translate="">Directori UPC</a>
+              <a tal:attributes="href string:https://directori.upc.edu/directori/dadesUE.jsp?id=${dades_unitat/codi_upc}" target="_blank"><tal:t
+                i18n:translate="">Directori UPC</tal:t><span class="visually-hidden"> (<tal:nw i18n:domain="genweb" i18n:translate="obrir_link_finestra_nova">Obrir link a una finestra nova</tal:nw>)</span></a>
             </p>
             <p tal:condition="not:upc_config/treu_enllac_contacte">
               <a tal:attributes="href view/getContactFormURL"
