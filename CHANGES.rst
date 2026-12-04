@@ -2,11 +2,18 @@ Changelog
 =========
 
 
-1.42 (unreleased)
+1.42 (2026-12-04)
 -----------------
 
-- Nothing changed yet.
-
+* [UPD] Imagenes con el nuevo color corportativo [Iago López]
+* [FIX] Accesibilidad: pie de contacto sin role="contentinfo" duplicado y botones de cerrar traducidos [Iago López]
+* [FIX] Accesibilidad (WCAG 2.2 AA): avisos de ventana nueva y etiquetas de formularios [Iago López]
+  - Aviso «s'obre en una finestra nova» en el pie de contacto (Directori UPC) y en Notícies UPC; el icono de enlace externo ya no es un enlace vacío.
+  - Formularios internos (crear Genweb, paquetes, utilidades) con etiquetas y sin identificadores repetidos.
+* [FIX] Panel UPC: no truncar el idioma de los correos de contacto al guardar [Iago López]
+  Desde collective.z3cform.datagridfield 3.0.1 la columna Choice del datagrid
+  llega ya convertida a string y no como lista; el [0] dejaba 'c' en vez de 'ca'
+  y fallaba con ConstraintNotSatisfied. Solo se desempaqueta si llega como lista.
 
 1.41 (2026-11-16)
 -----------------
