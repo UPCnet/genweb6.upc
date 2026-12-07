@@ -2,11 +2,10 @@ Changelog
 =========
 
 
-1.43 (unreleased)
+1.43 (2026-12-07)
 -----------------
 
-- Nothing changed yet.
-
+* [FIX] Dependabot: websocket-driver 0.7.5 → 0.8.3 y cross-spawn 7.0.6 → 7.1.2 (alertas #80-#87) [Iago López]
 
 1.42 (2026-12-04)
 -----------------
